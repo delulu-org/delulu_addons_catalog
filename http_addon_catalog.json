@@ -29,6 +29,15 @@
       "publisher": "not-phoenix",
       "manifestUrl": "https://subfox.not-phoenix.workers.dev/manifest.json",
       "logo": "https://subfox.not-phoenix.workers.dev/logo.png"
+    },
+    {
+      "id": "dev.fearless.torrentbridge",
+      "name": "Torrent Bridge",
+      "version": "1.0.0",
+      "type": "http",
+      "description": "Aggregates public Stremio torrent addons (Torrentio by default) into Delulu's torrent contract.",
+      "publisher": "fearless",
+      "manifestUrl": "https://torrentbridge.not-phoenix-plus.workers.dev/manifest.json"
     }
   ]
 }
